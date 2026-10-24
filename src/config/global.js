@@ -313,8 +313,8 @@ export default {
     },
     {
       referencia:
-        'Blanco, I., & Segarra-Oña, M. (2017). Estudio exploratorio del uso del e-Marketing como estrategia para micro, pequeñas y medianas empresas de servicios. Puente (Universidad Pontificia Bolivariana), 7(2), 29–37.',
-      link: 'https://doi.org/10.18566/puente.v7n2.a03',
+        'Blanco, I., & Segarra-Oña, M. (2013). Estudio exploratorio del uso del e-Marketing como estrategia para micro, pequeñas y medianas empresas de servicios. Puente 7(2), 29–37 ',
+      link: 'https://riunet.upv.es/server/api/core/bitstreams/52f17a5f-1f95-4d0d-a7d8-6490ca61efd4/content',
     },
     {
       referencia:
