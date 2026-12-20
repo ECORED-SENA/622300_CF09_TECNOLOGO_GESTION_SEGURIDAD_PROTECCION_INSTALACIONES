@@ -308,7 +308,7 @@ export default {
     },
     {
       referencia:
-        'Barrios, R. (2019). Identidad corporativa y los valores organizacionales, desde un Liderazgo de Avanzada. Revista Scientific, 4(14), 347-366.',
+        'Barrios, R. (2019). Identidad corporativa y los valores organizacionales, desde un liderazgo de avanzada. Revista Scientific, 4(14), 347–366.',
       link: '',
     },
     {
@@ -352,7 +352,7 @@ export default {
     },
     {
       referencia:
-        'Moreno, A. (2009). Lineamientos para la Creación de una Cultura de Servicio al Cliente en una Empresa del Sector Alimentos: Caso Martmore Ltda. [Tesis de pregrado, Universidad del Rosario].',
+        'Moreno, A. (2009). Lineamientos para la creación de una cultura de servicio al cliente en una empresa del sector alimentos: caso Martmore Ltda. [Tesis de pregrado, Universidad del Rosario].',
       link: '',
     },
     {
@@ -382,7 +382,7 @@ export default {
     },
     {
       referencia:
-        'Parasuraman, A., Zeithaml, V., y Berry, L. (1988). SERVQUAL: A multiple-item scale for measuring consumer perceptions of service quality. Journal of retailing, 64(1), 12-40.',
+        'Parasuraman, A., Zeithaml, V., y Berry, L. (1988). SERVQUAL: A multiple-item scale for measuring consumer perceptions of service quality. Journal of Retailing, 64(1), 12-40.',
       link: '',
     },
     {
@@ -411,7 +411,7 @@ export default {
     },
     {
       referencia:
-        'Universidad del Tolima, Facultad de Ciencias de la Educación. (2020). Netiqueta: Código de Urbanidad Digital: Protocolo, etiqueta y normas básicas.',
+        'Universidad del Tolima, Facultad de Ciencias de la Educación. (2020). Netiqueta: código de urbanidad digital: protocolo, etiqueta y normas básicas.',
       link: '',
     },
     {
@@ -427,7 +427,7 @@ export default {
         {
           nombre: 'Claudia Johanna Gómez Pérez',
           cargo:
-            'Profesional 06 - Responsable Ecosistema Virtual de Recursos Educativos Digitales',
+            'Profesional 06. Responsable Ecosistema Virtual de Recursos Educativos Digitales ',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],
@@ -436,34 +436,34 @@ export default {
       titulo: 'CONTENIDO INSTRUCCIONAL',
       autores: [
         {
-          nombre: 'Ana Roció Rosero Cortes',
+          nombre: 'Ana Rocío Rosero Cortes',
           cargo: 'Experta temática',
           centro:
-            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+            'Centro de Gestión Administrativa - Regional Distrito Capital',
         },
         {
           nombre: 'Leonardo Camacho Acevedo',
           cargo: 'Experto temático',
           centro:
-            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+            'Centro de Gestión Administrativa - Regional Distrito Capital',
         },
         {
           nombre: 'Alba Mireya Orjuela Toro',
           cargo: 'Experta temática',
           centro:
-            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+            'Centro de Gestión Administrativa - Regional Distrito Capital',
         },
         {
           nombre: 'Juan Pablo Cristancho Cubillos',
           cargo: 'Experto temático',
           centro:
-            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+            'Centro de Gestión Administrativa - Regional Distrito Capital',
         },
         {
-          nombre: 'María Angelica Gómez Morales',
+          nombre: 'María Angélica Gómez Morales',
           cargo: 'Experta temática',
           centro:
-            'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
+            'Centro de Gestión Administrativa - Regional Distrito Capital',
         },
         {
           nombre: 'Paula Marcela Vidal Quintero',
@@ -519,7 +519,7 @@ export default {
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'German Acosta Ramos',
+          nombre: 'Germán Acosta Ramos',
           cargo: 'Locución',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',

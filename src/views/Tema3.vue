@@ -205,7 +205,7 @@
         .bloque-texto-g__img(
           :style="{ backgroundImage: `url(${require_src('@/assets/curso/temas/t3/img23.jpg')})` }")
         .bloque-texto-g__texto.p-4
-          p La rapidez y el cumplimiento de los tiempos establecidos influyen en la percepción de calidad del servicio. Por ello, la gestión del tiempo debe reducir esperas y facilitar respuestas oportunas. La ISO 10001 destaca la puntualidad como principio para prestar el servicio con la mayor celeridad posible (Organización Internacional de Normalización, 2018a; Siviachay et al., 2023).
+          p La rapidez y el cumplimiento de los tiempos establecidos influyen en la percepción de calidad del servicio. Por ello, la gestión del tiempo debe reducir esperas y facilitar respuestas oportunas. La ISO 10001 destaca la puntualidad como principio para prestar el servicio con la mayor celeridad posible (Organización Internacional de Normalización, 2018a; Siavichay et al., 2023).
       p.mb-5 La gestión eficaz del tiempo en la atención al cliente puede desarrollarse mediante las siguientes acciones:
       .row.justify-content-center.mb-5
         .col-lg-10
@@ -273,7 +273,7 @@
               caption Tabla con fines didácticos que presenta los tipos de eventos.
               thead
                 tr
-                  th.ajuste-border-tabla.texto-left Tipo de Evento
+                  th.ajuste-border-tabla.texto-left Tipo de evento
                   th.texto-left Descripción
               tbody
                 tr
@@ -340,7 +340,7 @@
             .row.align-items-center
               .col-lg.mb-4.mb-lg-0
                 h3 Comunicación
-                p.mb-0 Se determinan las estrategias y los canales para promocionar el evento y y convocar al público objetivo.
+                p.mb-0 Se determinan las estrategias y los canales para promocionar el evento y convocar al público objetivo.
               .col-auto(data-aos="zoom-in")
                 figure
                   img(src='@/assets/curso/temas/t3/img34.png', alt='' style="width: 300px").m-auto

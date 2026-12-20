@@ -238,24 +238,24 @@
           caption Tabla con fines didácticos que presenta los tipos de contingencias.
           thead
             tr
-              th.ajuste-border-tabla.texto-left Tipo de Contingencia
+              th.ajuste-border-tabla.texto-left Tipo de contingencia
               th.ajuste-border-tabla.texto-left Ejemplo
-              th.texto-left Posible Solución
+              th.texto-left Posible solución
           tbody
             tr
-              td.ajuste-border-tabla.texto-left.text-weight-bold Falla Técnica
+              td.ajuste-border-tabla.texto-left.text-weight-bold Falla técnica
               td.ajuste-border-tabla.texto-left Caída del sistema de control de acceso o de la plataforma de venta de entradas en línea.
               td.texto-left Implementar sistemas de respaldo (redundancia), tener un protocolo de acceso manual preparado y un equipo técnico de respuesta rápida.
             tr.ajuste-color-tabla
-              td.ajuste-border-tabla.texto-left.text-weight-bold Incidente de Seguridad
+              td.ajuste-border-tabla.texto-left.text-weight-bold Incidente de seguridad
               td.ajuste-border-tabla.texto-left Un altercado entre visitantes o la detección de un objeto sospechoso durante un evento.
               td.texto-left Disponer de personal de seguridad capacitado en desescalada de conflictos, protocolos de evacuación claros y coordinación con las fuerzas de seguridad.
             tr
-              td.ajuste-border-tabla.texto-left.text-weight-bold Crisis de Reputación
+              td.ajuste-border-tabla.texto-left.text-weight-bold Crisis de reputación
               td.ajuste-border-tabla.texto-left Una queja masiva y viral en redes sociales sobre un mal servicio o un fallo de seguridad.
               td.texto-left Tener un plan de comunicación de crisis, monitorear activamente las redes sociales y responder de manera rápida, transparente y empática.
             tr.ajuste-color-tabla
-              td.ajuste-border-tabla.texto-left.text-weight-bold Cancelación de Evento
+              td.ajuste-border-tabla.texto-left.text-weight-bold Cancelación de evento
               td.ajuste-border-tabla.texto-left Cancelación de último minuto debido a condiciones meteorológicas extremas o incomparecencia del artista principal.
               td.texto-left Contratar un seguro de cancelación, tener un plan de comunicación claro para los asistentes y establecer una política de devolución de entradas eficiente.
       p.mb-0 La identificación de estos escenarios facilita la preparación de respuestas específicas, la asignación de responsabilidades y la reducción de los efectos que una contingencia puede generar sobre las personas, el servicio y la reputación institucional.

@@ -55,7 +55,7 @@
         .bloque-texto-g__img(
           :style="{ backgroundImage: `url(${require_src('@/assets/curso/temas/t2/img6.jpg')})` }")
         .bloque-texto-g__texto.p-4
-          p El ciclo del servicio comprende la secuencia de interacciones que experimenta el cliente, desde el contacto inicial hasta la finalización de la atención; las cuales, se conocen como momentos de verdad. Su análisis permite identificar puntos críticos, corregir fallas y fortalecer la calidad, la eficiencia y la fidelización (Restrepo et al., 2006).
+          p El ciclo del servicio comprende la secuencia de interacciones que experimenta el cliente, desde el contacto inicial hasta la finalización de la atención; las cuales se conocen como momentos de verdad. Su análisis permite identificar puntos críticos, corregir fallas y fortalecer la calidad, la eficiencia y la fidelización (Restrepo et al., 2006).
       p.mb-5 Las principales interacciones del ciclo se organizan de acuerdo con el recorrido del cliente y son las siguientes:
       .row.justify-content-center.mb-5
         .col-lg-10
@@ -229,7 +229,7 @@
       .row.justify-content-center.align-items-center.mb-5
         .col-xl.mb-4.mb-lg-0
           .caja-2.mb-3(data-aos="fade-right")
-            p.mb-0 La tecnología ha ampliado los canales de atención y la capacidad de los clientes para comunicar públicamente sus experiencias. Por ello, las organizaciones deben gestionar estos medios con criterios que fortalezcan la confianza y protejan su reputación (Blanco y Segarra-Oña, 2017; Morales Ospina, 2019).
+            p.mb-0 La tecnología ha ampliado los canales de atención y la capacidad de los clientes para comunicar públicamente sus experiencias. Por ello, las organizaciones deben gestionar estos medios con criterios que fortalezcan la confianza y protejan su reputación (Blanco y Segarra-Oña, 2013; Morales Ospina, 2019).
           .row.align-items-center
             .col-xl-auto.d-none.d-xl-block(data-aos="zoom-in")
               figure
