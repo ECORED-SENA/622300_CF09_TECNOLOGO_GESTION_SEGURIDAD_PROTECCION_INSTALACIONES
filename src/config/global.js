@@ -298,7 +298,7 @@ export default {
   referencias: [
     {
       referencia:
-        'Albrecht, K. (2006). La revolución de servicio (2.a ed.). Panamericana Editorial.',
+        'Albrecht, K. (2006). La revolución de servicio (2.ª ed.). Panamericana Editorial.',
       link: '',
     },
     {
@@ -313,7 +313,7 @@ export default {
     },
     {
       referencia:
-        'Blanco, I., & Segarra-Oña, M. (2013). Estudio exploratorio del uso del e-Marketing como estrategia para micro, pequeñas y medianas empresas de servicios. Puente 7(2), 29–37 ',
+        'Blanco, I., & Segarra-Oña, M. (2013). Estudio exploratorio del uso del e-Marketing como estrategia para micro, pequeñas y medianas empresas de servicios. Puente 7(2), 29–37. ',
       link: 'https://riunet.upv.es/server/api/core/bitstreams/52f17a5f-1f95-4d0d-a7d8-6490ca61efd4/content',
     },
     {
@@ -396,7 +396,7 @@ export default {
     },
     {
       referencia:
-        'Serna, H. (1999). Gerencia estratégica. Planeación y gestión (4.a ed.). 3R Ediciones.',
+        'Serna, H. (1999). Gerencia estratégica. Planeación y gestión (4.ª ed.). 3R Ediciones.',
       link: '',
     },
     {
@@ -416,7 +416,7 @@ export default {
     },
     {
       referencia:
-        'Zeithaml, V., y Bitner, M. J. (2002). Marketing de servicios (2.a ed.). McGraw–Hill.',
+        'Zeithaml, V., y Bitner, M. J. (2002). Marketing de servicios (2.a ed.). McGraw-Hill.',
       link: '',
     },
   ],
